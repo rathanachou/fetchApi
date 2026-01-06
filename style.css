@@ -1,0 +1,21 @@
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    background-color: rgb(170, 168, 165);
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    text-align: center;
+    background: #cb1f1f;
+}
+h2 {
+    text-align: center;
+    background: rgb(170, 168, 165);
+}
